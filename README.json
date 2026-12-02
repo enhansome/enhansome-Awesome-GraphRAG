@@ -19,7 +19,7 @@
             "open_issues": 3,
             "owner": "DEEP-PolyU",
             "repo": "LinearRAG",
-            "stars": 575,
+            "stars": 576,
             "topics": [
               "graphrag",
               "llms",
@@ -44,7 +44,7 @@
             "open_issues": 3,
             "owner": "DEEP-PolyU",
             "repo": "LinearRAG",
-            "stars": 575,
+            "stars": 576,
             "topics": [
               "graphrag",
               "llms",
@@ -69,7 +69,7 @@
             "open_issues": 11,
             "owner": "GraphRAG-Bench",
             "repo": "GraphRAG-Benchmark",
-            "stars": 527,
+            "stars": 526,
             "topics": [
               "analysis",
               "benchmark",
@@ -98,7 +98,7 @@
             "open_issues": 11,
             "owner": "GraphRAG-Bench",
             "repo": "GraphRAG-Benchmark",
-            "stars": 527,
+            "stars": 526,
             "topics": [
               "analysis",
               "benchmark",
@@ -150,10 +150,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-06-20T23:54:03Z",
-            "open_issues": 4,
+            "open_issues": 5,
             "owner": "XMUDeepLIT",
             "repo": "MemGraphRAG",
-            "stars": 235,
+            "stars": 236,
             "topics": [
               "agent-memory",
               "graph-construction",
@@ -182,7 +182,7 @@
             "open_issues": 0,
             "owner": "XMUDeepLIT",
             "repo": "LegalGraphRAG",
-            "stars": 74,
+            "stars": 75,
             "topics": [
               "graphrag",
               "legal",
@@ -280,7 +280,7 @@
             "open_issues": 7,
             "owner": "XiaoxinHe",
             "repo": "Awesome-Graph-LLM",
-            "stars": 2449,
+            "stars": 2450,
             "topics": []
           },
           "first_seen": "2026-08-28T23:08:56.846Z"
@@ -349,7 +349,7 @@
             "open_issues": 11,
             "owner": "GraphRAG-Bench",
             "repo": "GraphRAG-Benchmark",
-            "stars": 527,
+            "stars": 526,
             "topics": [
               "analysis",
               "benchmark",
@@ -378,7 +378,7 @@
             "open_issues": 23,
             "owner": "JayLZhou",
             "repo": "GraphRAG",
-            "stars": 1543,
+            "stars": 1544,
             "topics": []
           },
           "first_seen": "2026-08-28T23:08:56.846Z"
@@ -586,7 +586,7 @@
             "open_issues": 23,
             "owner": "qhjqhj00",
             "repo": "MemoRAG",
-            "stars": 2281,
+            "stars": 2282,
             "topics": [
               "long-llm",
               "memory",
@@ -701,11 +701,11 @@
             "id": 866513204,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T03:50:01Z",
-            "open_issues": 238,
+            "last_commit": "2026-12-02T10:44:25Z",
+            "open_issues": 246,
             "owner": "HKUDS",
             "repo": "LightRAG",
-            "stars": 40966,
+            "stars": 40992,
             "topics": [
               "docling",
               "genai",
@@ -734,11 +734,11 @@
             "id": 778431525,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-30T21:54:37Z",
+            "last_commit": "2026-12-01T13:05:24Z",
             "open_issues": 69,
             "owner": "microsoft",
             "repo": "graphrag",
-            "stars": 36790,
+            "stars": 36806,
             "topics": [
               "gpt",
               "gpt-4",
@@ -763,11 +763,11 @@
             "id": 679343504,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T18:48:50Z",
-            "open_issues": 1154,
+            "last_commit": "2026-12-02T11:26:08Z",
+            "open_issues": 1169,
             "owner": "topoteretes",
             "repo": "cognee",
-            "stars": 33760,
+            "stars": 33799,
             "topics": [
               "agent-memory",
               "agent-skills",
@@ -804,11 +804,11 @@
             "id": 840056306,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T01:11:45Z",
-            "open_issues": 579,
+            "last_commit": "2026-12-01T19:35:40Z",
+            "open_issues": 585,
             "owner": "getzep",
             "repo": "graphiti",
-            "stars": 33207,
+            "stars": 33243,
             "topics": [
               "agents",
               "graph",
@@ -831,10 +831,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-30T09:14:16Z",
-            "open_issues": 145,
+            "open_issues": 150,
             "owner": "semantica-agi",
             "repo": "semantica",
-            "stars": 14912,
+            "stars": 14928,
             "topics": [
               "agent-memory",
               "ai",
@@ -872,11 +872,11 @@
             "id": 1003043071,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T03:44:48Z",
-            "open_issues": 321,
+            "last_commit": "2026-12-02T02:00:50Z",
+            "open_issues": 316,
             "owner": "vitali87",
             "repo": "code-graph-rag",
-            "stars": 5457,
+            "stars": 5461,
             "topics": [
               "ai",
               "ast",
@@ -918,7 +918,7 @@
             "open_issues": 84,
             "owner": "gusye1234",
             "repo": "nano-graphrag",
-            "stars": 4014,
+            "stars": 4015,
             "topics": [
               "gpt",
               "gpt-4o",
@@ -967,7 +967,7 @@
             "open_issues": 23,
             "owner": "JayLZhou",
             "repo": "GraphRAG",
-            "stars": 1543,
+            "stars": 1544,
             "topics": []
           },
           "first_seen": "2026-08-28T23:08:56.846Z"
@@ -1018,11 +1018,11 @@
             "id": 748030359,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T14:22:32Z",
-            "open_issues": 46,
+            "last_commit": "2026-12-02T11:53:55Z",
+            "open_issues": 45,
             "owner": "FalkorDB",
             "repo": "GraphRAG-SDK",
-            "stars": 1039,
+            "stars": 1042,
             "topics": [
               "falkordb",
               "genai",
@@ -1053,7 +1053,7 @@
             "open_issues": 2,
             "owner": "bibinprathap",
             "repo": "VeritasGraph",
-            "stars": 327,
+            "stars": 328,
             "topics": [
               "agent",
               "ai-agents",
@@ -1136,7 +1136,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:02:40.343Z",
+    "last_updated": "2026-12-02T11:55:47.248Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome-GraphRAG: A curated list of resources (surveys, papers, benchmarks, and opensource projects) on graph-based retrieval-augmented generation. ",
